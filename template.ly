@@ -6,6 +6,10 @@
   instrument = "INSTRUMENT"
 }
 
+\paper {
+  #(set-paper-size "letter")
+}
+
 \markup \vspace #1  % extra space after title
 
 \score {
